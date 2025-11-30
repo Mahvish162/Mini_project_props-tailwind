@@ -1,0 +1,14 @@
+import React from 'react'
+import LeftContent from './LeftContent'
+import RightContent from './RightContent'
+
+const Page1Content = (props) => {
+  return (
+    <div className='py-10 flex justify-between h-[90vh] px-18 '>
+     <LeftContent/>
+     <RightContent user={props.user}/>
+    </div>
+  )
+}
+
+export default Page1Content
